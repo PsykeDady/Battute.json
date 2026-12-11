@@ -1,0 +1,226 @@
+{
+  "foodLaws": [
+    {
+      "title": "Interazione nucleare forte del Chupa Chups",
+      "short": "Non si riesce ad aprire un lecca lecca.",
+      "description": "L'involucro del lecca lecca è tenuto insieme da una forza di interazione superiore alle capacità meccaniche dell'essere umano, rendendo necessario il ricorso a strumenti di taglio.",
+      "tag": ["dolci", "confezione", "apertura", "fisica nucleare"]
+    },
+    {
+      "title": "Legame molecolare del formaggino",
+      "short": "La linguetta si stacca, il formaggino no.",
+      "description": "La resistenza del legame tra il formaggino e il suo involucro di alluminio è sempre superiore alla resistenza strutturale della linguetta predisposta per la sua apertura.",
+      "latexFormula": "R_{\\text{linguetta}} < R_{\\text{involucro}}",
+      "tag": ["formaggio", "confezione", "apertura", "resistenza"]
+    },
+    {
+      "title": "Adesione quantistica della pellicola",
+      "short": "La pellicola aderisce a tutto tranne che al recipiente.",
+      "description": "La pellicola trasparente manifesta proprietà adesive straordinarie nei confronti di sé stessa, perdendole quasi completamente in prossimità della superficie che dovrebbe sigillare.",
+      "tag": ["pellicola", "conservazione", "adesione"]
+    },
+    {
+      "title": "Principio di indeterminazione di Garofalo",
+      "short": "Il tempo di cottura della pasta è soggetto alle indeterminazioni quantistiche.",
+      "description": "Non è possibile conoscere il tempo di cottura della pasta e contemporaneamente osservare la confezione nella sua interezza.",
+      "tag": ["pasta", "tempo", "cottura", "indeterminazione"],
+      "variants": [
+        "Corollario temporale di Garofalo"
+      ]
+    },
+    {
+      "title": "Corollario temporale di Garofalo",
+      "short": "Ci vuole più tempo a trovare il tempo di cottura che a cuocere la pasta.",
+      "description": "Il tempo necessario a individuare sulla confezione il tempo di cottura della pasta è sempre superiore al tempo di cottura stesso.",
+      "latexFormula": "t_{\\text{ricerca}} > t_{\\text{cottura}}",
+      "tag": ["pasta", "tempo", "cottura", "confezione"]
+    },
+    {
+      "title": "Paradosso della cannuccia del tè",
+      "short": "La cannuccia del tè è sempre meno resistente della confezione che deve bucare.",
+      "description": "La resistenza strutturale della cannuccia è sempre inferiore alla resistenza della superficie per la cui perforazione è stata progettata.",
+      "latexFormula": "R_{\\text{cannuccia}} < R_{\\text{confezione}}",
+      "tag": ["tè", "cannuccia", "confezione", "resistenza"],
+      "variants": [
+        "Corollario della sete"
+      ]
+    },
+    {
+      "title": "Corollario della sete",
+      "short": "Più hai sete, più facilmente si piegherà la cannuccia.",
+      "description": "La probabilità di deformazione irreversibile della cannuccia durante il tentativo di perforazione della confezione aumenta proporzionalmente alla sete dell'osservatore.",
+      "latexFormula": "P_{\\text{deformazione}} \\propto S_{\\text{sete}}",
+      "tag": ["tè", "cannuccia", "sete", "probabilità"]
+    },
+    {
+      "title": "Assioma delle porzioni dei tortellini",
+      "short": "La porzione consigliata di tortellini non è sufficiente.",
+      "description": "La porzione consigliata di tortellini, o di qualunque altra pasta ripiena, è sempre inferiore alla quantità necessaria a soddisfare la fame media di un essere umano, tendendo empiricamente alla sua metà.",
+      "latexFormula": "\\frac{P_{\\text{consigliata}}}{P_{\\text{necessaria}}} \\approx \\frac{1}{2}",
+      "tag": ["pasta", "tortellini", "porzione", "fame"]
+    },
+    {
+      "title": "Formula di dispersione del popcorn",
+      "short": "Non è mai l'ultimo popcorn.",
+      "description": "In presenza di carta utilizzata come rivestimento interno di una scodella, esisterà sempre almeno un popcorn nascosto tra le sue pieghe, indipendentemente dal numero di ispezioni effettuate.",
+      "latexFormula": "\\forall n \\in \\mathbb{N},\\quad N_{\\text{residui}}(n) \\geq 1",
+      "tag": ["popcorn", "carta", "dispersione", "infinito"]
+    },
+    {
+      "title": "Principio di inerzia del ketchup",
+      "short": "Non esce niente, poi esce tutto.",
+      "description": "Il ketchup permane nel proprio stato di quiete all'interno della bottiglia, opponendosi a qualsiasi sollecitazione esterna, fino all'istante in cui ne fuoriesce una quantità catastrofica.",
+      "tag": ["ketchup", "salsa", "inerzia", "fluidodinamica"]
+    },
+    {
+      "title": "Relatività termica del microonde",
+      "short": "Il piatto scotta, il cibo è ancora freddo.",
+      "description": "Durante il riscaldamento a microonde, il recipiente può raggiungere temperature paragonabili a quelle della superficie solare, mentre l'alimento in esso contenuto permane allo stato congelato.",
+      "latexFormula": "T_{\\text{piatto}} \\gg T_{\\text{alimento}}",
+      "tag": ["microonde", "temperatura", "cottura", "termodinamica"]
+    },
+    {
+      "title": "Teorema di indivisibilità delle fette biscottate",
+      "short": "Non puoi spalmare la marmellata senza rompere la fetta biscottata.",
+      "description": "Non esiste una pressione applicabile durante la spalmatura della marmellata che garantisca contemporaneamente una distribuzione uniforme della stessa e l'integrità strutturale della fetta biscottata.",
+      "tag": ["colazione", "fetta biscottata", "marmellata", "pressione"]
+    },
+    {
+      "title": "Principio di esclusione della mozzarella",
+      "short": "Aprendo la mozzarella ti bagnerai.",
+      "description": "Due mozzarelle contenute nella stessa confezione non possono essere separate senza proiettare parte del liquido di conservazione sulla maglietta dell'osservatore.",
+      "tag": ["mozzarella", "formaggio", "liquido", "fluidodinamica"]
+    },
+    {
+      "title": "Legge di non proporzionalità delle porzioni",
+      "short": "Il numero nella porzione non è divisibile per i commensali.",
+      "description": "Il numero di unità alimentari contenute in una confezione non è mai esattamente divisibile per il numero dei commensali presenti.",
+      "latexFormula": "N_{\\text{alimenti}} \\bmod N_{\\text{commensali}} \\neq 0",
+      "tag": ["porzione", "commensali", "divisibilità"],
+      "variants": [
+        "Corollario dell'ultima porzione"
+      ]
+    },
+    {
+      "title": "Corollario dell'ultima porzione",
+      "short": "Nessuno mangerà l'ultimo pezzo.",
+      "description": "L'ultima unità alimentare rimane nel piatto per educazione reciproca, nonostante tutti i commensali desiderino consumarla.",
+      "tag": ["porzione", "commensali", "educazione"]
+    },
+    {
+      "title": "Formula della distribuzione probabilistica del fattore di golosità",
+      "short": "La voglia ti verrà quando non lo avrai.",
+      "description": "La probabilità di desiderare un determinato alimento è inversamente correlata alla sua disponibilità nella dispensa, raggiungendo il proprio massimo teorico in condizioni di totale assenza.",
+      "latexFormula": "P_{\\text{voglia}}(D)=\\frac{1}{1+D}",
+      "tag": ["golosità", "voglia", "probabilità", "dispensa"],
+      "variants": [
+        "Corollario dell'acquisto preventivo",
+        "Corollario temporale della golosità",
+        "Paradosso della proprietà alimentare"
+      ]
+    },
+    {
+      "title": "Corollario dell'acquisto preventivo",
+      "short": "Ora che l'hai comprato non ti va più.",
+      "description": "L'acquisto preventivo di un alimento precedentemente desiderato determina l'immediato annullamento della sua appetibilità, indipendentemente dall'intensità del desiderio originario.",
+      "tag": ["golosità", "voglia", "acquisto", "dispensa"]
+    },
+    {
+      "title": "Corollario temporale della golosità",
+      "short": "Ti verrà voglia quando i supermercati saranno chiusi.",
+      "description": "Il fattore di golosità raggiunge la propria massima intensità negli intervalli temporali in cui risulta impossibile acquistare l'alimento desiderato.",
+      "tag": ["golosità", "voglia", "tempo", "supermercato"]
+    },
+    {
+      "title": "Paradosso della proprietà alimentare",
+      "short": "L'hanno già mangiato.",
+      "description": "In un sistema domestico condiviso, la proprietà di un alimento è subordinata al suo stato di conservazione e alla sua appetibilità. Un alimento desiderabile appartiene a tutti, un alimento già consumato apparteneva esclusivamente a chi lo sta cercando, mentre un alimento deteriorato non è mai appartenuto a nessuno. La transizione tra questi tre stati avviene spontaneamente, senza necessità di consenso da parte dei proprietari.",
+      "tag": ["golosità", "proprietà", "famiglia", "convivenza", "coinquilino"]
+    },
+    {
+      "title": "Bugia del peccato universale",
+      "short": "Gli alimenti più facili e salutari da cucinare sono i più buoni.",
+      "description": "L'affermazione secondo cui gli alimenti più salutari e semplici da preparare siano anche i più gustosi costituisce una delle più diffuse falsificazioni della letteratura scientifica culinaria. Sperimentalmente, la bontà percepita di un alimento tende invece a crescere in funzione della sua insalubrità e della complessità di preparazione.",
+      "latexFormula": "B \\propto I \\cdot C",
+      "tag": ["salute", "golosità", "cucina", "bontà"],
+      "variants": [
+        "Corollario del peccato",
+        "Paradosso della parmigiana"
+      ]
+    },
+    {
+      "title": "Corollario del peccato",
+      "short": "Se lo rendi più salutare, sarà meno buono.",
+      "description": "Qualunque tentativo di ridurre l'insalubrità di una ricetta tradizionale comporta una conseguente diminuzione della sua appetibilità percepita.",
+      "tag": ["salute", "ricetta", "golosità", "bontà"]
+    },
+    {
+      "title": "Paradosso della parmigiana",
+      "short": "Quanto è buona da mangiare, tanto è faticosa da preparare.",
+      "description": "Il massimo piacere derivante dal consumo di una pietanza coincide con il minimo entusiasmo nel prepararla e nel lavare le stoviglie risultanti dalla sua preparazione.",
+      "tag": ["parmigiana", "cucina", "fatica", "stoviglie"]
+    },
+    {
+      "title": "Legge del guasto degli alimenti",
+      "short": "Non lo hai chiuso bene.",
+      "description": "Qualunque alimento deterioratosi prima del consumo è considerato vittima di un errore umano nella conservazione, indipendentemente dalla sua effettiva data di scadenza.",
+      "tag": ["conservazione", "scadenza", "deterioramento"],
+      "variants": [
+        "Variante del consumabile fresco",
+        "Legge ignorata della secchezza",
+        "Osservazione sulla proliferazione",
+        "Corollario del caseario",
+        "Principio di conservazione della colpa"
+      ]
+    },
+    {
+      "title": "Variante del consumabile fresco",
+      "short": "Andava messo in frigo.",
+      "description": "La necessità di refrigerare un alimento viene universalmente riconosciuta soltanto dopo il suo deterioramento.",
+      "tag": ["frigorifero", "conservazione", "deterioramento"]
+    },
+    {
+      "title": "Legge ignorata della secchezza",
+      "short": "Il surgelato non dura in eterno.",
+      "description": "L'essere umano attribuisce erroneamente al congelatore la capacità di arrestare lo scorrere del tempo. Il ritrovamento di reperti alimentari risalenti a precedenti ere geologiche costituisce la principale evidenza sperimentale di tale convinzione.",
+      "latexFormula": "\\lim_{T\\to-18^\\circ\\mathrm{C}} t_{\\text{durata percepita}}=+\\infty",
+      "tag": ["congelatore", "surgelato", "tempo", "conservazione"]
+    },
+    {
+      "title": "Osservazione sulla proliferazione",
+      "short": "È gonfio.",
+      "description": "L'aumento spontaneo del volume di una confezione determina il passaggio dell'alimento dalla gastronomia alla microbiologia.",
+      "tag": ["confezione", "deterioramento", "microbiologia", "volume"]
+    },
+    {
+      "title": "Corollario del caseario",
+      "short": "Puoi togliere la muffa.",
+      "description": "Secondo la tradizione orale domestica, la rimozione della porzione visibilmente contaminata ripristinerebbe istantaneamente l'integrità dell'intero alimento. Tale convinzione viene tramandata di generazione in generazione, indipendentemente dalla sua effettiva validità microbiologica.",
+      "tag": ["formaggio", "muffa", "conservazione", "microbiologia"]
+    },
+    {
+      "title": "Principio di conservazione della colpa",
+      "short": "È colpa di chi lo ha usato per ultimo.",
+      "description": "In un sistema domestico condiviso, sia esso familiare o costituito da conviventi o coinquilini, la colpa del deterioramento alimentare non può essere né creata né distrutta, ma soltanto trasferita da un occupante all'altro.",
+      "latexFormula": "\\sum_{i=1}^{n} C_i=\\text{costante}",
+      "tag": ["colpa", "famiglia", "convivenza", "coinquilino", "conservazione"],
+      "variants": [
+        "Corollario dell'ultimo utilizzatore",
+        "Variante universitaria",
+        "Paradosso della proprietà alimentare"
+      ]
+    },
+    {
+      "title": "Corollario dell'ultimo utilizzatore",
+      "short": "L'hai aperto tu per ultimo.",
+      "description": "In seguito al deterioramento di un alimento, la responsabilità dell'evento tende a concentrarsi sull'ultimo individuo noto ad aver utilizzato la confezione, indipendentemente dalle sue effettive responsabilità.",
+      "tag": ["colpa", "famiglia", "convivenza", "coinquilino"]
+    },
+    {
+      "title": "Variante universitaria",
+      "short": "Non è mio, non l'ho comprato io.",
+      "description": "In assenza di un responsabile identificabile per il deterioramento di un alimento, tutti gli occupanti dell'abitazione negano simultaneamente di averlo mai acquistato, aperto o utilizzato.",
+      "tag": ["colpa", "università", "coinquilino", "convivenza"]
+    }
+  ]
+}
