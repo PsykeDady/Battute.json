@@ -25,7 +25,8 @@
       "description": "Non è possibile conoscere il tempo di cottura della pasta e contemporaneamente osservare la confezione nella sua interezza.",
       "tag": ["pasta", "tempo", "cottura", "indeterminazione"],
       "variants": [
-        "Corollario temporale di Garofalo"
+        "Corollario temporale di Garofalo",
+        "Corollario dell'ottimizzazione fallimentare di Garofalo"
       ]
     },
     {
@@ -34,6 +35,12 @@
       "description": "Il tempo necessario a individuare sulla confezione il tempo di cottura della pasta è sempre superiore al tempo di cottura stesso.",
       "latexFormula": "t_{\\text{ricerca}} > t_{\\text{cottura}}",
       "tag": ["pasta", "tempo", "cottura", "confezione"]
+    },
+    {
+      "title": "Corollario dell'ottimizzazione fallimentare di Garofalo",
+      "short": "Se metti a cuocere la pasta e fai altro, la pasta si scuocerà.",
+      "description": "Qualunque tentativo di aggirare il principio di indeterminazione di Garofalo mediante la parallelizzazione dei processi di ricerca e cottura comporta inevitabilmente il superamento del tempo di cottura ottimale. L'informazione diventa pertanto disponibile soltanto quando non è più utile.",
+      "tag": ["pasta", "cottura", "tempo", "garofalo", "ottimizzazione", "parallelismo"]
     },
     {
       "title": "Paradosso della cannuccia del tè",
