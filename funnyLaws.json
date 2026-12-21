@@ -1,6 +1,22 @@
 {
   "foodLaws": [
     {
+	  "title": "Distorsione spazio-temporale del dolce",
+	  "short": "C'è sempre spazio per il dolce.",
+	  "description": "Non importa quanto tu abbia mangiato a cena, per il dolce c'è sempre spazio. In presenza di un dessert, lo spazio disponibile all'interno dello stomaco subisce una distorsione incompatibile con le normali leggi della fisica, indipendentemente dal suo precedente stato di saturazione.",
+	  "latexFormula": "\\lim_{S\\to100\\%} V_{\\text{dolce}}>0",
+	  "tag": ["dolce", "stomaco", "sazietà", "spazio-tempo", "golosità"],
+	  "variants": [
+	    "Ipotesi del secondo stomaco"
+	  ]
+	},
+	{
+	  "title": "Ipotesi del secondo stomaco",
+	  "short": "Il dolce va in un altro stomaco.",
+	  "description": "Sebbene la sua esistenza rimanga nascosta agli occhi della scienza, la distorsione spazio-temporale del dolce troverebbe piena spiegazione nella presenza di un secondo stomaco, anatomicamente indipendente dal primo e destinato esclusivamente alla digestione dei dolci. L'ipotesi non è stata dimostrata, ma nemmeno confutata.",
+	  "tag": ["dolce", "stomaco", "digestione", "anatomia", "ipotesi"]
+	},
+    {
       "title": "Interazione nucleare forte del Chupa Chups",
       "short": "Non si riesce ad aprire un lecca lecca.",
       "description": "L'involucro del lecca lecca è tenuto insieme da una forza di interazione superiore alle capacità meccaniche dell'essere umano, rendendo necessario il ricorso a strumenti di taglio.",
